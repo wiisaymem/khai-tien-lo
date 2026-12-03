@@ -65,11 +65,11 @@ Mọi sát thương, tầm, tốc độ quái, respawn, XP/drop dưới đây l�
 - Chiêu mới: chiêu 1 giá8 MP/CD4s/hệ số105% công; chiêu 2 giá12 MP/CD6s/hệ số130%, tầm360. Tâm pháp mới của 7 hệ dùng cùng +12%/+5%/+6% để đối chiếu cân bằng.
 | Hệ | Vũ khí | Hai chiêu mới | Cơ chế |
 |---|---|---|---|
-| Thể | găng | Thiết Thân Phản Kích / Hồi Nguyên Quyền | phản25% ST nhận trong5s; hồi4% HP khi dùng với mục tiêu |
+| Thể | găng | Thiết Thân Phản Kích / Hồi Nguyên Quyền | phản25% ST nhận trong5s; hồi4% HP khi chiêu trúng |
 | Hỏa | quạt | Tam Điệp Hỏa / Hỏa Vũ | cháy6% công/s trong5s, cộng dồn |
 | Thủy | đàn | Hàn Âm / Băng Tâm | chậm50% trong4s; chiêu2 đóng băng1s |
 | Lôi | trượng | Liên Lôi / Lôi Chấn | choáng0,7s; lan2 mục tiêu gần với55% công |
-| Ma | quỷ la phiên | Huyết Ẩm / Ma Triều | hồi30% công khi tung chiêu có mục tiêu |
+| Ma | quỷ la phiên | Huyết Ẩm / Ma Triều | hồi30% công khi chiêu trúng |
 | Mộc | phi tiêu | Độc Đằng / Căn Phược | độc5% công/s trong6s; chiêu2 trói1,5s |
 | Phật | tích trượng | Kim Quang / Liên Hoa | chiêu đánh xa360; chiêu2 hệ số130% |
 
